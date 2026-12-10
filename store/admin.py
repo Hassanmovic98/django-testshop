@@ -1,4 +1,5 @@
 from django.contrib import admin
-from .models import Product
+from .models import Product, CartItem, Order, OrderItem
 
-admin.site.register(Product)
+
+admin.site.register([Product, CartItem, Order, OrderItem])

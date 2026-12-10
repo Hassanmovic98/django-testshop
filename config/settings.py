@@ -152,3 +152,5 @@ DJOSER = {
     'USER_CREATE_PASSWORD_RETYPE': True, #sign up must force user to retype password
 }
 
+
+
